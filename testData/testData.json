@@ -1,0 +1,10 @@
+{
+  "loginUrl": "https://practicetestautomation.com/practice-test-login/",
+  "homeUrl": "https://practicetestautomation.com/logged-in-successfully/",
+  "testData": {
+    "validUsername": "student",
+    "validPassword": "Password123",
+    "invalidUsername": "invalidUser",
+    "invalidPassword": "invalidPass"
+  }
+}
